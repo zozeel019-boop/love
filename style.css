@@ -1,0 +1,285 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, #39202e, transparent 45%),
+    linear-gradient(135deg, #090909, #180e17, #090909);
+  color: #fff;
+  font-family: Tahoma, Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  position: relative;
+  z-index: 2;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  color: #fff;
+  margin-bottom: 45px;
+}
+
+.logo span {
+  color: #d9a6b8;
+}
+
+.main-heart {
+  font-size: 100px;
+  color: #d98ba8;
+  text-shadow: 0 0 20px #d98ba8,
+               0 0 50px #a94d72;
+  animation: heartbeat 1.5s infinite;
+  margin-bottom: 25px;
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.18);
+  }
+}
+
+h1 {
+  font-size: 35px;
+  margin-bottom: 15px;
+  color: #f2d5df;
+}
+
+.subtitle {
+  color: #c6aeb8;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+button {
+  background: linear-gradient(135deg, #a95b7b, #704056);
+  color: white;
+  border: 1px solid #d49bb1;
+  padding: 15px 30px;
+  border-radius: 40px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 20px #a95b7b55;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 30px #d98ba8;
+}
+
+.message-box {
+  display: none;
+  margin-top: 30px;
+  padding: 25px;
+  width: min(400px, 90vw);
+  border: 1px solid #a95b7b;
+  border-radius: 20px;
+  background: #ffffff0c;
+  backdrop-filter: blur(12px);
+  animation: appear 0.5s ease;
+}
+
+.message-box.show {
+  display: block;
+}
+
+.message-box p {
+  color: #f4d8e3;
+  line-height: 2;
+  font-size: 19px;
+  margin-bottom: 20px;
+}
+
+footer {
+  position: absolute;
+  bottom: 20px;
+  color: #987c89;
+  font-size: 12px;
+}
+
+.hearts {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.floating-heart {
+  position: absolute;
+  bottom: -40px;
+  color: #d98ba8;
+  opacity: 0.5;
+  animation: floatUp 7s linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 27px;
+  }
+
+  .main-heart {
+    font-size: 85px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+}
+
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: radial-gradient(circle, #39202e, #090909 75%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 1s ease, visibility 1s ease;
+}
+
+.splash-screen.hide {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.splash-heart {
+  color: #d98ba8;
+  font-size: 100px;
+  text-shadow: 0 0 25px #d98ba8;
+  animation: heartbeat 1.2s infinite;
+}
+
+.splash-screen h1 {
+  font-size: 28px;
+  letter-spacing: 4px;
+  margin-top: 20px;
+}
+
+.splash-screen p {
+  color: #c6aeb8;
+  margin-top: 10px;
+}
+
+.loader {
+  width: 45px;
+  height: 45px;
+  border: 3px solid #553244;
+  border-top-color: #e6a5bd;
+  border-radius: 50%;
+  margin-top: 35px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Luxury Message Card */
+
+.message-box {
+  width: min(420px, 90%);
+  padding: 30px 25px;
+  margin-top: 35px;
+  border: 1px solid #c28ba4;
+  border-radius: 25px;
+  background: linear-gradient(
+    145deg,
+    #ffffff12,
+    #9c456020
+  );
+  backdrop-filter: blur(20px);
+  box-shadow:
+    0 15px 50px #00000070,
+    0 0 25px #b45d8140;
+  animation: appear 0.6s ease;
+}
+
+.message-box p {
+  font-size: 20px;
+  color: #f8dce8;
+  line-height: 2;
+  text-shadow: 0 0 10px #d98ba855;
+}
+
+.message-box button {
+  margin-top: 10px;
+  background: linear-gradient(135deg, #bd7896, #75445c);
+  border: none;
+  padding: 12px 25px;
+}
+
+.message-box button:hover {
+  transform: scale(1.05);
+}
+.message-icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.close-btn {
+  background: transparent;
+  border: 1px solid #c28ba4;
+  margin-right: 8px;
+}
+.click-heart {
+  position: fixed;
+  color: #e69bb8;
+  font-size: 28px;
+  pointer-events: none;
+  z-index: 999;
+  text-shadow: 0 0 15px #e69bb8;
+  animation: clickFloat 1.2s ease-out forwards;
+}
+
+@keyframes clickFloat {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(0.5);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-90px) scale(1.7);
+  }
+}

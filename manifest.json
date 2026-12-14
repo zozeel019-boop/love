@@ -1,0 +1,22 @@
+
+{
+  "name": "EL ZOZE LOVE",
+  "short_name": "LOVE",
+  "description": "A Beautiful World of Feelings",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090909",
+  "theme_color": "#180e17",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "love-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
